@@ -1,0 +1,21 @@
+{
+  "name": "node_tasks",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js localhost 3000"
+  },
+  "keywords": [],
+  "author": "Caio Zanzarini <czanzarini@gmail.com> (https://github.com/ciocaz)",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.1",
+    "mysql2": "^3.18.0",
+    "nodemon": "^3.1.14",
+    "sequelize": "^6.37.7"
+  }
+}

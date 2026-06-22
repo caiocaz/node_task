@@ -1,0 +1,161 @@
+* {
+  font-family: Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 1em;
+  color: #db4c3f;
+}
+
+p {
+  text-align: center;
+  margin-top: 1em;
+  color: #636363;
+}
+
+#navbar {
+  padding: 1em 2em;
+  margin-bottom: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #db4c3f;
+  color: #fff;
+}
+
+#navbar ul {
+  display: flex;
+  padding: 1em;
+  list-style: none;
+}
+
+#navbar ul li {
+  margin-left: 1.5em;
+}
+
+#navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2em auto;
+}
+
+.container form {
+  margin-top: 1.5em;
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1em;
+}
+
+.form-control label {
+  font-weight: bold;
+  margin-bottom: 0.3em;
+}
+
+.form-control input,
+.form-control textarea {
+  padding: 7px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+
+form input[type='submit'] {
+  background-color: #db4c3f;
+  color: #fff;
+  padding: 0.7em 1.5em;
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  margin-top: 1em;
+}
+
+.task-list li {
+  padding: 0.5em;
+  margin-bottom: 1em;
+  border-bottom: 1px solid #efefef;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* info container holds description + date on one line */
+.task-list li .info {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.task-list li .info p {
+  margin: 1em;
+  text-align: left;
+}
+
+.task-list .title {
+  font-weight: bold;
+  color: #db4c3f;
+  transition: 0.5s;
+  font-size: 1.2em;
+  padding: inherit;
+}
+
+.task-list .title:hover {
+  color: #333;
+}
+
+.actions {
+  display: flex;
+}
+
+.actions i {
+  font-size: 1.5em;
+  margin-right: 0.6em;
+  color: #333;
+}
+
+.actions i:hover {
+  color: #db4c3f;
+}
+
+.actions form {
+  margin: 0;
+}
+
+.actions button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.title.done {
+  text-decoration: line-through;
+  color: #ccc;
+}
+
+p.done {
+  text-decoration: line-through;
+  color: #ccc;
+}
+
+/* date paragraphs should be left-aligned instead of the global center rule */
+.task-list .info .date,
+.task-list li .date {
+  text-align: left;
+  width: 100%;
+  margin-top: 0.3em;
+}
+
